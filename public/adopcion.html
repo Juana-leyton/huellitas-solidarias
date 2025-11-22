@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>Huellitas Solidarias - Prototipo</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+<header class="navbar">
+  <div class="navbar-container">
+    <div class="logo">
+      <span class="logo-text"><i class="fas fa-paw" style="color:#d6b384;  margin-right:10px"></i>Huellitas Solidarias</span>
+    </div>   
+    <nav class="nav-links">
+      <a href="index.html" class="active">Inicio</a>
+      <a href="registra.html">Registra</a>
+      <a href="adopcion.html">Adopta</a>
+      <a href="apoya.html">Apóyanos</a>
+      <a href="contacto.html">Contáctanos</a>
+    </nav>
+  </div>
+</header>
+
+<section class="pets-section" id="mascotas">
+  <h2>Animalitos Disponibles para Adopción</h2>
+  <div class="pets-container" id="pets-container">
+  </div>
+</section>
+
+<div id="adopt-modal" class="modal hidden">
+  <div class="modal-content adopt-modal-box"> 
+    <span id="close-adopt-modal" class="close">&times;</span>
+    <div class="adopt-pet-header">
+      <img id="adopt-pet-img" src="" alt="Mascota">
+      <h2 id="adopt-pet-name"></h2>
+      <p id="adopt-pet-info"></p>
+      <p id="adopt-pet-refuge" class="refuge-info"></p>
+    </div>
+    <form id="adopt-form" class="adopt-form">
+      <input type="hidden" id="animal-id">
+      <label>Tu nombre:</label>
+      <input type="text" id="adopt-name" required>
+      <label>Tu correo:</label>
+      <input type="email" id="adopt-email" required>
+      <label>Mensaje:</label>
+      <textarea id="adopt-message" placeholder="¿Por qué quieres adoptar?"></textarea>
+      <button type="submit" class="btn-enviar">Enviar solicitud</button>
+    </form>
+  </div>
+</div>
+
+<footer>
+   <small>Prototipo TRL5 - Huellitas Solidarias</small>
+</footer>
+  
+<script src="js/mascotas.js"></script>
+
+</body>
+</html>

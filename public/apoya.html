@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donaciones - Huellitas Solidarias</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="/css/style.css" />
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #fbf4e5;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        .donaciones-container {
+            max-width: 500px;
+            margin: 40px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .donacion-item {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .donacion-item strong {
+            font-size: 18px;
+            color: #444;
+        }
+
+        .qr-box img {
+            width: 200px;
+            margin-top: 10px;
+            border-radius: 10px;
+        }
+        .donaciones-container {
+    flex: 1;
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: center;   /* <-- Centra todo el texto */
+  }
+    </style>
+</head>
+
+<body>
+  <header class="navbar">
+  <div class="navbar-container">
+    <div class="logo">
+      <span class="logo-text"><i class="fas fa-paw" style="color:#d6b384;  margin-right:10px"></i>Huellitas Solidarias</span>
+    </div>
+    
+    <nav class="nav-links">
+      <a href="index.html" class="active">Inicio</a>
+      <a href="registra.html">Registra</a>
+      <a href="adopcion.html">Adopta</a>
+      <a href="apoya.html">Apóyanos</a>
+      <a href="contacto.html">Contáctanos</a>
+    </nav>
+  </div>
+</header>
+    <div class="donaciones-container">
+        <h2>💛 Apoya a Huellitas Solidarias</h2>
+        <p>Tu aporte nos ayuda a seguir salvando vidas. ¡Gracias por ayudar!</p>
+
+        <div class="donacion-item">
+            <strong>🏦 Cuenta Bancaria:</strong><br>
+            Banco Colombia<br>
+            Cuenta de Ahorros<br>
+            <b>123-456789-01</b>
+        </div>
+
+        <div class="donacion-item">
+            <strong>📱 Nequi:</strong><br>
+            <b>300 123 4567</b>
+        </div>
+
+        <div class="donacion-item">
+            <strong>📱 Daviplata:</strong><br>
+            <b>301 987 6543</b>
+        </div>
+
+        <div class="donacion-item">
+            <b>-----------------------------------------------------------------</b>
+        </div>
+
+        <div class="qr-box">
+            <strong>📷 QR para donar:</strong><br>
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=HuellitasSolidariasDonar" alt="QR de donación">
+        </div>
+    </div>
+
+</body>
+</html>
+

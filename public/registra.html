@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>Panel Refugio - Huellitas Solidarias</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+<header class="navbar">
+  <div class="navbar-container">
+    <div class="logo">
+      <span class="logo-text"><i class="fas fa-paw" style="color:#d6b384;  margin-right:10px"></i>Huellitas Solidarias</span>
+    </div>  
+    <nav class="nav-links">
+      <a href="index.html" class="active">Inicio</a>
+      <a href="registra.html">Registra</a>
+      <a href="adopcion.html">Adopta</a>
+      <a href="apoya.html">Apóyanos</a>
+      <a href="contacto.html">Contáctanos</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="create-animal-new">
+
+    <h2 class="section-title">Crear nueva mascota</h2>
+    <form style="justify-content: center;" id="create-animal" class="form-card"> 
+      <div class="form-group">
+           <label>Nombre</label>
+           <input name="nombre" placeholder="Ej: Rocky" required />
+      </div>
+      <div class="form-group">
+          <label>Especie</label>
+          <input name="especie" placeholder="Ej: Perro, Gato" required />
+      </div>
+      <div class="form-group">
+           <label>Edad</label>
+           <input name="edad" placeholder="Ej: 3 años" />
+      </div>
+      <div class="form-group">
+          <label>Estado de salud</label>
+          <input name="salud" placeholder="Ej: Vacunado, Desparasitado" />
+      </div>
+      <div class="form-group">
+           <label>Foto</label>
+           <input id="foto" type="file" accept="image/*" />
+           <input type="hidden" name="photo_url" />
+      </div>
+      <div class="form-group">
+           <label>Refugio</label>
+           <select name="refuge_id" required>
+               <option value="">Seleccionar refugio</option>
+           </select>
+      </div>
+      <div class="form-group">
+            <label>Latitud</label>
+            <input name="lat" readonly />
+      </div>
+      <div class="form-group">
+          <label>Longitud</label>
+          <input name="lng" readonly />
+      </div>
+      <button type="submit" class="btn-submit">Crear Animal</button>
+        <div id="create-result"></div>
+    </form>
+</section>
+
+<section class="create-animal-new">
+      <h2 class="section-title">Solicitudes de adopción</h2>
+      <div id="adoptions-list"></div>
+</section>
+</main>
+
+<footer>
+   <small>Prototipo TRL5 - Huellitas Solidarias</small>
+</footer>
+  
+<script src="js/registra.js"></script>
+
+</body>
+</html>

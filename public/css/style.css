@@ -1,0 +1,751 @@
+body { 
+  font-family: Inter, Arial, sans-serif;
+  margin:0; 
+  padding:0; 
+  color:#222; 
+  background:#fbf4e5; 
+}
+
+header { 
+  background:#2b6cb0; 
+  color:white; 
+  padding:12px 20px; 
+}
+
+header h1 { 
+  margin:0; 
+  font-size:20px; 
+}
+
+nav a { 
+  color:#e6f0ff; 
+  text-decoration:none; 
+  margin-right:8px; 
+}
+
+main { 
+  padding:20px; 
+  max-width:1000px; 
+  margin:0 auto; 
+}
+
+.grid { 
+  display:grid; 
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); 
+  gap:12px; 
+  margin-top:12px; 
+}
+
+.card { 
+  background:white; 
+  border-radius:8px; 
+  box-shadow:0 2px 6px rgba(0,0,0,0.06); 
+  overflow:hidden; 
+  display:flex; 
+  flex-direction:column; 
+}
+
+.card img.photo { 
+  width:100%; 
+  height:160px; 
+  object-fit:cover; 
+  background:#eee; 
+}
+
+.card-body { 
+  padding:12px; 
+  flex:1; 
+  display:flex; 
+  flex-direction:column; 
+  gap:8px; 
+}
+
+button { 
+  padding:8px 10px; 
+  border-radius:6px; 
+  border: none; 
+  cursor:pointer; 
+  background:#2b6cb0; 
+  color:white; 
+}
+
+form input, form select { 
+  display:block; 
+  width: 90%; 
+  padding:8px; 
+  margin:6px 0; 
+  border-radius:6px; 
+  border:1px solid #cbd5e1; 
+}
+
+footer { 
+  text-align:center; 
+  padding:12px; 
+  color:#666; 
+}
+
+.modal { 
+  position:fixed; 
+  inset:0; 
+  display:flex; 
+  align-items:center; 
+  justify-content:center; 
+  background:rgba(0,0,0,0.35); 
+}
+
+.modal.hidden { 
+  display:none; 
+}
+
+.modal-content { 
+  background:white; 
+  padding:16px; 
+  border-radius:8px; 
+  width:90%; 
+  max-width:700px; 
+}
+
+.adoption { 
+  background:white; 
+  padding:8px; 
+  margin:8px 0; 
+  border-radius:6px; 
+  box-shadow:0 1px 4px rgba(0,0,0,0.05); 
+}
+
+/* Menú */
+.navbar {
+  background-color: #fbf4e5;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo-text {
+  font-family: 'Brush Script MT', cursive;
+  font-size: 32px;
+  color: #586133; 
+}
+
+.nav-links a {
+  margin-left: 20px;
+  font-size: 16px;
+  color: #555;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #586133;
+}
+
+.nav-links .active {
+  color: #586133;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+}
+
+/* Diseño Index */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 80vh;
+  background-image: url("/images/fondo.jpeg");  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Filtro oscuro */
+.hero-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: rgba(0,0,0,0.45); /* intensidad de oscuridad */
+  backdrop-filter: blur(2px);
+  z-index: 1;
+}
+
+/* Contenido centrado */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  color: white; 
+}
+
+.hero-subtitle {
+  letter-spacing: 3px;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.hero-title {
+  font-size: 70px;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+/* Estilo de botones */
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.btn-secondary:hover {
+  background: rgba(255,255,255,0.55);
+}
+
+/* Diseño sección de requisitos */
+.adoption-requirements {
+  padding: 20px 20px;
+  background: #fbf4e5;
+  text-align: center;
+}
+
+.adoption-requirements h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #333;
+  font-weight: 700;
+}
+
+.requirements-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.req-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.req-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+}
+
+.req-card i {
+  font-size: 40px;
+  color: #d6b384;
+  margin-bottom: 15px;
+}
+
+.req-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.req-card p {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.4rem;
+}
+
+/* Diseño de sección de mascotas */
+.pets-section {
+  padding: 20px 20px;
+  background: #fbf4e5;
+  text-align: center;
+}
+
+.pets-section h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+.pets-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.pet-card {
+  background: #f9f9f9;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform .2s ease;
+}
+
+.pet-card:hover {
+  transform: translateY(-6px);
+}
+
+.pet-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.pet-info {
+  padding: 20px;
+  text-align: left;
+}
+
+.pet-info h3 {
+  font-size: 1.4rem;
+  margin-bottom: 5px;
+}
+
+.pet-info p {
+  margin: 4px 0;
+  color: #555;
+}
+
+.adopt-btn {
+  display: block;
+  width: 80%;      
+  margin: 15px auto;     
+  padding: 10px 20px;
+  background: #d6b384;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background .2s ease;
+}
+
+.adopt-btn:hover {
+  background: #946638;
+}
+
+/* Fondo oscurecido */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal.hidden {
+  display: none;
+}
+
+/* Caja del modal */
+.adopt-modal-box {
+  background: white;
+  width: 90%;
+  max-width: 450px;
+  padding: 20px;
+  border-radius: 14px;
+  animation: fadeIn 0.25s ease-in-out;
+  position: relative;
+}
+
+/* Animación suave */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.92); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Botón cerrar */
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Cabecera con imagen */
+.adopt-pet-header {
+  text-align: center;
+}
+
+.adopt-pet-header img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.refuge-info {
+  font-size: 14px;
+  color: #777;
+}
+
+/* Diseño Formulario de adopción */
+
+.adopt-form label {
+  font-weight: bold;
+  margin-top: 10px;
+  display: block;
+}
+
+.adopt-form input,
+.adopt-form textarea {
+  width: 94%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.btn-enviar {
+  width: 100%;
+  background: #d6b384;
+  padding: 12px;
+  border-radius: 6px;
+  color: white;
+  font-size: 18px;
+  border: none;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.btn-enviar:hover {
+  background: #c59d64;
+}
+
+#adoptions-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.adoption-card {
+  width: 300px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.adoption-card:hover {
+  transform: scale(1.02);
+}
+
+.adoption-photo {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.adoption-info {
+  margin-top: 10px;
+}
+
+.adoption-info h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.adoption-actions {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.adoption-actions button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+}
+
+.adoption-actions button:first-child {
+  background-color: #4CAF50;
+}
+
+.adoption-actions button:last-child {
+  background-color: #D9534F;
+}
+
+.create-animal-new h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #333;
+  font-weight: 700;
+  text-align:center
+}
+
+.section-title {
+    font-size: 26px;
+    margin-bottom: 10px;
+    font-weight: 700;
+    color: #333;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-submit {
+    background: #d6b384;
+    color: white;
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.25s;
+}
+
+.btn-submit:hover {
+    background: #c79c65;
+}
+
+.hint {
+    font-size: 12px;
+    color: #777;
+}
+
+/* Campo de archivo */
+#foto {
+    padding: 10px;
+    border-radius: 8px;
+    background: #fafafa;
+}
+
+.form-card button {
+    grid-column: span 2;
+    margin-top: 10px;               
+    padding: 15px;
+    background: #d6b384;
+    color: white;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background .3s;
+}
+
+.form-card button:hover {
+    background: #b99768;
+}
+
+.form-card {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;  
+    gap: 25px 30px;                 
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+#foto,
+input[name="photo_url"] {
+    grid-column: span 2;  
+}
+
+select[name="refuge_id"] {
+    grid-column: span 2;
+}
+
+.create-animal-new {
+    margin-bottom: 60px !important;
+}
+
+section {
+    margin-bottom: 50px;  
+}
+
+select[name="refuge_id"] {
+    width: 97% !important;
+    box-sizing: border-box;
+}
+
+/* Fondo oscuro */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.modal.hidden {
+  display: none;
+}
+
+/* Caja del modal */
+.contact-box {
+  background: white;
+  padding: 25px;
+  width: 90%;
+  max-width: 350px;
+  border-radius: 12px;
+  text-align: center;
+  position: relative;
+  animation: fadeIn 0.25s ease-in-out;
+}
+
+/* Botón cerrar */
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Animación */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Diseño contacto */
+.hero2 {
+  position: relative;
+  width: 100%;
+  height: 80vh;
+  background-image: url("/images/fondo_contacto.jpeg");  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Filtro oscuro */
+.hero2-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background: rgba(0,0,0,0.45); /* intensidad de oscuridad */
+  backdrop-filter: blur(2px);
+  z-index: 1;
+}
+
+/* Contenido centrado */
+.hero2-content {
+  position: relative;
+  z-index: 2;
+  color: white; 
+}
+
+.hero2-subtitle {
+  letter-spacing: 3px;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.hero2-title {
+  font-size: 70px;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+/* Estilo de botones */
+.hero2-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.btn-primary {
+  background: #bc8346;
+  padding: 14px 35px;
+  border-radius: 40px;
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #946638;
+}
+
+.btn-secondary {
+  background: rgba(255,255,255,0.35);
+  backdrop-filter: blur(10px);
+  padding: 14px 35px;
+  border-radius: 40px;
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
